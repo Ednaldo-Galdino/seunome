@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-metallic-navy {
+    background: linear-gradient(135deg, #07172b 0%, #0e2a4a 50%, #163d6b 100%);
+  }
+
+  .bg-metallic-blue-card {
+    background: linear-gradient(145deg, #0c233f 0%, #133358 60%, #081a30 100%);
+  }
+
+  .bg-metallic-bar {
+    background: linear-gradient(90deg, #091c33 0%, #0e3057 35%, #184b80 70%, #0b223f 100%);
+  }
+
+  .bg-metallic-btn {
+    background: linear-gradient(135deg, #1e528a 0%, #2b74c7 50%, #1b497d 100%);
+    box-shadow: 0 4px 15px rgba(43, 116, 199, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .bg-metallic-btn:hover {
+    background: linear-gradient(135deg, #2561a3 0%, #3584e4 50%, #205591 100%);
+    box-shadow: 0 6px 20px rgba(53, 132, 228, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  }
+
+  .border-metallic {
+    border-color: rgba(96, 165, 250, 0.35);
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.12);
+  }
+
+  .border-metallic-glow {
+    border-color: rgba(125, 211, 252, 0.5);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+  }
+
+  .text-metallic-shine {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 40%, #ffffff 70%, #7dd3fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}

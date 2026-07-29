@@ -1,0 +1,6 @@
+{
+  "name": "Seu Nome Refrigeração",
+  "description": "Site oficial de instalação, higienização e manutenção de ar condicionado Split da Seu Nome Refrigeração.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
